@@ -2,6 +2,7 @@ import { useState } from 'react';
 
 const Contacto = () => {
     const [name, setName] = useState('');
+    const [apellido, setApellido] = useState(''); // Nuevo estado para apellido
     const [email, setEmail] = useState('');
     const [message, setMessage] = useState('');
     const [errors, setErrors] = useState({});
@@ -9,6 +10,14 @@ const Contacto = () => {
     const validateName = () => {
         if (name.trim() === '') {
             return 'El nombre es obligatorio';
+        }
+        return '';
+    };
+
+    // Validación para apellido
+    const validateApellido = () => {
+        if (apellido.trim() === '') {
+            return 'El apellido es obligatorio';
         }
         return '';
     };
@@ -33,20 +42,44 @@ const Contacto = () => {
     const handleSubmit = (e) => {
         e.preventDefault();
         const nameError = validateName();
+        const apellidoError = validateApellido();
         const emailError = validateEmail();
         const messageError = validateMessage();
 
-        if (nameError || emailError || messageError) {
+        if (nameError || apellidoError || emailError || messageError) {
             setErrors({
                 name: nameError,
+                apellido: apellidoError,
                 email: emailError,
                 message: messageError,
             });
         } else {
             // Submit the form
-            console.log('Formulario enviado', { name, email, message });
+            console.log('Formulario enviado', { name, apellido, email, message });
             setErrors({});
         }
+    };
+
+    // Método para sumar dos variables con manejo básico de errores
+    const sumar = (a, b) => {
+        try {
+            if (typeof a !== 'number' || typeof b !== 'number') {
+                throw new Error('Ambos parámetros deben ser números');
+            }
+            return a + b;
+        } catch (error) {
+            console.error('Error en sumar:', error.message);
+            return null;
+        }
+    };
+
+    // Función para borrar los datos del formulario
+    const handleClear = () => {
+        setName('');
+        setApellido('');
+        setEmail('');
+        setMessage('');
+        setErrors({});
     };
 
     return (
@@ -66,6 +99,20 @@ const Contacto = () => {
                         required
                     />
                     {errors.name && <div className="invalid-feedback">{errors.name}</div>}
+                </div>
+                {/* Casilla de apellido después de nombre */}
+                <div className="mb-3">
+                    <label htmlFor="apellido" className="form-label">Apellido:</label>
+                    <input
+                        type="text"
+                        id="apellido"
+                        name="apellido"
+                        className="form-control"
+                        value={apellido}
+                        onChange={(e) => setApellido(e.target.value)}
+                        required
+                    />
+                    {errors.apellido && <div className="invalid-feedback">{errors.apellido}</div>}
                 </div>
                 <div className="mb-3">
                     <label htmlFor="email" className="form-label">Correo Electrónico:</label>
@@ -93,6 +140,13 @@ const Contacto = () => {
                     {errors.message && <div className="invalid-feedback">{errors.message}</div>}
                 </div>
                 <button type="submit" className="btn btn-success">Enviar Datos</button>
+                <button
+                    type="button"
+                    className="btn btn-secondary ms-2"
+                    onClick={handleClear}
+                >
+                    Borrar Datos
+                </button>
             </form>
         </div>
     );

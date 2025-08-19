@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helader.ia - Tienda de Helados</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --color-azul-oscuro: #174C68;
+      --color-azul-medio: #2176AE;
+      --color-azul-claro: #39A9DB;
+      --color-amarillo-suave: #FFF9B0;
+    }
+
+    body {
+      background-color: var(--color-amarillo-suave);
+    }
+
+    header {
+      background-color: var(--color-azul-oscuro) !important;
+    }
+
+    .navbar {
+      background-color: var(--color-azul-medio) !important;
+    }
+
+    .navbar-brand,
+    .navbar-nav .nav-link {
+      color: #fff !important;
+    }
+
+    .card {
+      border: none;
+      background-color: var(--color-azul-claro);
+      color: #174C68;
+    }
+
+    .card-title {
+      color: var(--color-azul-oscuro);
+    }
+
+    .border.bg-light {
+      background-color: var(--color-amarillo-suave) !important;
+      border-color: var(--color-azul-claro) !important;
+    }
+
+    .btn-primary {
+      background-color: var(--color-azul-medio);
+      border-color: var(--color-azul-medio);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-azul-oscuro);
+      border-color: var(--color-azul-oscuro);
+    }
+
+    footer {
+      background-color: var(--color-azul-oscuro) !important;
+      color: #FFF9B0 !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Encabezado -->
+  <header class="text-white text-center py-4 mb-3">
+    <h1 class="display-4 fw-bold">Helader.ia</h1>
+    <p class="lead mb-0">¡La inteligencia artificial de los helados!</p>
+  </header>
+
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg mb-4">
+    <div class="container">
+      <a class="navbar-brand" href="#">Helader.ia</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Sabores</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Promociones</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sección de contenido -->
+  <main class="container mb-5">
+    <div class="row">
+      <div class="col-md-8 mx-auto">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h2 class="card-title mb-3">Bienvenido a Helader.ia</h2>
+            <p class="card-text">
+              Descubre los sabores más innovadores y deliciosos creados por inteligencia artificial.
+              En Helader.ia, cada helado es una experiencia única. ¡Explora nuestro menú y encuentra tu favorito!
+            </p>
+            <div class="row mt-4">
+              <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 text-center bg-light">
+                  <h5 class="fw-bold" style="color: var(--color-azul-oscuro);">Vainilla Quantum</h5>
+                  <p class="mb-0">Clásico reinventado con algoritmos de sabor.</p>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 text-center bg-light">
+                  <h5 class="fw-bold" style="color: var(--color-azul-medio);">Chocolate Neural</h5>
+                  <p class="mb-0">Intensidad y suavidad en cada byte.</p>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <div class="border rounded p-3 text-center bg-light">
+                  <h5 class="fw-bold" style="color: var(--color-azul-claro);">Frambuesa Deep Learning</h5>
+                  <p class="mb-0">Frescura optimizada por IA.</p>
+                </div>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary mt-3">Ver todos los sabores</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-3">
+    <div class="container">
+      <small>&copy; 2025 Helader.ia. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
