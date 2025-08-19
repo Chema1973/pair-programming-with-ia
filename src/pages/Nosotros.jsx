@@ -22,6 +22,9 @@ function Nosotros() {
           </li>
         ))}
       </ul>
+// Texto de bienvenida
+
+    // buccle listando miembros de junta directiva
 
     </>
   )
