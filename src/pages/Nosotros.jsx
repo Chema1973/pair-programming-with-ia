@@ -10,21 +10,18 @@ function Nosotros() {
   return (
     <>
       <h1>Sobre Nosotros</h1>
-      <p>Bienvenidos a nuestra organización,  
-    Aquí la pasión es nuestra motivación.  
-    Con esfuerzo y dedicación,  
-    formamos un gran equipo en acción.</p>
+      <p>Bienvenidos a nuestra organización,
+        Aquí la pasión es nuestra motivación.
+        Con esfuerzo y dedicación,
+        formamos un gran equipo en acción.</p>
       <ul>
         {miembros.map((miembro, idx) => (
           <li key={idx}>
-        {miembro.nombre} - {miembro.cargo}  
-        juntos avanzamos, nunca nos rezago.
+            {miembro.nombre} - {miembro.cargo}
+            juntos avanzamos, nunca nos rezago.
           </li>
         ))}
       </ul>
-// Texto de bienvenida
-
-// buccle listando miembros de junta directiva
 
     </>
   )
